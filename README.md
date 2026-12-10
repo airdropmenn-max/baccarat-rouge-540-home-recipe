@@ -10,8 +10,10 @@ ambergris in the heart, fir balsam, cedar, sugar cane, ambroxan and oakmoss in
 the base — as a measured 30 ml eau de parfum at 20%.
 
 `main.py` (stdlib only) writes the recipe to `/output/entry.txt`:
-120 drops of concentrate (20 drops = 1 ml, so 6 ml) plus 24 ml perfumer's
-alcohol, macerated 4 weeks in the dark, with a patch test, flammability and
-ventilation notes, wear and storage guidance.
+120 drops (20 drops = 1 ml, so 6 ml) plus 24 ml perfumer's
+alcohol — 30 parts at 4 drops per part — macerated 4 weeks in the dark,
+then chilled 0–4 °C for 24 hours and filtered through coffee paper,
+with a patch test, flammability and ventilation notes, wear and
+storage guidance.
 
 Entry for the [make.fun bounty](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670).
